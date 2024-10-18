@@ -1,6 +1,6 @@
-## Live version
-### Configuration
-#### FrontEnd `.env` file
+
+## Configuration
+### FrontEnd `.env` file
 ```env
 NEXT_PUBLIC_BASE=`http://deviceIP:3000` # je potreba zmeni na IP zarizeni
 NEXT_PUBLIC_API_URL=`http://172.254.5.5:9999`
@@ -12,7 +12,7 @@ NEXT_PUBLIC_STAG_SERVER=`https://ws.ujep.cz/ws`
 ```
  - `deviceIP` needs to be HOST ip
 
-#### BackEnd `.env` file
+### BackEnd `.env` file
 ```env
 PORT=9999 
 HOST=172.254.5.5
@@ -24,7 +24,7 @@ INVERVAL_ZOBRAZENI_HODINY= 4
 ```
  - `DB_URL` needs to be edited to have same `user:password` as [docker-compose.yml](https://github.com/KopyTKG/laborky/blob/Live/docker-compose.yml)
 
-#### Running 
+## Running 
 
 `docker compose up --build`
 
