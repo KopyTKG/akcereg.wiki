@@ -1,7 +1,4 @@
-# Setup
-
 ## Live version
-
 ### Configuration
 #### FrontEnd `.env` file
 ```env
@@ -14,7 +11,6 @@ NEXT_PUBLIC_TIME_GAP=8 #Hodiny
 NEXT_PUBLIC_STAG_SERVER=`https://ws.ujep.cz/ws`
 ```
  - `deviceIP` needs to be HOST ip
----
 
 #### BackEnd `.env` file
 ```env
