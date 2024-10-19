@@ -13,11 +13,11 @@ Momentálně je možné modifikovat jen tyto položky
 
 ### Instalace
 
-**Live**
+**Prostředí Live verze** -
 [Instrukce pro spuštění](https://github.com/KopyTKG/laborky/wiki/Live-version)
 
-**Prostředí pro BackEnd**
+**Prostředí pro BackEnd** -
 [Instrukce pro spuštění](https://github.com/KopyTKG/laborky/wiki/BackEnd)
 
-**Prostředí pro FrontEnd**
+**Prostředí pro FrontEnd** -
 [Instrukce pro spuštění](https://github.com/KopyTKG/laborky/wiki/FrontEnd)
