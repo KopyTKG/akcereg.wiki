@@ -1,29 +1,26 @@
-## Configuration
-### FrontEnd `.env` file
-```env
-NEXT_PUBLIC_BASE=`http://deviceIP:3000` # je potreba zmeni na IP zarizeni
-NEXT_PUBLIC_API_URL=`http://172.254.5.5:9999`
+## Konfigurace
+### Upozornění
+Veškeré nastavení docker instance je nyní v [docker-compose.yml](https://github.com/KopyTKG/laborky/blob/Live/docker-compose.yml). Z tohoto důvodu nelze se přímo připojit na API či Databázi. Pro zvýšení bezpečnosti je nutno upravit uživatele a heslo pro `database` instanci a to samé nastavení dát do `DB_URL` u `backend` instance.
 
-NEXT_PUBLIC_TIME_GAP=8 #Hodiny
+#### Nutné úpravy
 
-# DEV VALUE NEED TO BE CHANGED
-NEXT_PUBLIC_STAG_SERVER=`https://ws.ujep.cz/ws`
-```
- - `deviceIP` needs to be HOST ip
+**Databáze**
+ - `environment`
+    - `PGPASSWORD`
+    - `POSTGRES_PASSWORD`
 
-### BackEnd `.env` file
-```env
-PORT=9999 
-HOST=172.254.5.5
-DB_URL=postgresql://postgres:postgres@172.254.5.4:5432/railway 
-INTERVAL_VYPISU_DNY=14 
-STAG_URL=https://ws.ujep.cz/
-MIN_TIME_ODZAPIS=8 #Hours
-INVERVAL_ZOBRAZENI_HODINY= 4
-```
- - `DB_URL` needs to be edited to have same `user:password` as [docker-compose.yml](https://github.com/KopyTKG/laborky/blob/Live/docker-compose.yml)
+**API instance**
+ - `args`
+    - `DB_URL` - totožné s *database*
+    - `STAG_URL` - přenastavit na živou instanci *STAG*
 
-## Running 
+**NextJS instance**
+ - `args`
+    - `NEXT_PUBLIC_BASE` - nastavit *IP* hostovacího zařízení + vnější port pro kontejner
+    - `NEXT_PUBLIC_STAG_SERVER`- přenastavit na živou instanci *STAG*
 
+
+
+### Spouštění 
 `docker compose up --build`
 
