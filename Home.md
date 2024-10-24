@@ -9,7 +9,7 @@ Momentálně je možné modifikovat jen tyto položky
  - `MIN_TIME_ODZAPIS` - Nastavení limitu pro odzápis
 
 *frontend*
- - `NEXT_PUBLIC_TIME_GAP` - Nastavení limitu pro zápis či odzápis
+ - `NEXT_PUBLIC_TIME_GAP` - Nastavení limitu pro odzápis
 
 ### Instalace
 
