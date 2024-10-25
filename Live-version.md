@@ -22,13 +22,12 @@ Veškeré nastavení docker instance je nyní v [docker-compose.yml](https://git
 
 
 ### Spouštění 
-**!!NUTNO MÍT PYTHON A BUN!!**
-
-[python](https://python.org/)
-[bun](https://bun.sh/)
-
-`make full`
-
-### Spouštění bez aktualizací
 `docker compose up --build`
+#### Instalace na Ubuntu server
+1. `git clone https://github.com/kopytkg/laborky`
+2. `sudo apt install make`
+3. `make full`
+
+
+
 
