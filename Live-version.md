@@ -22,5 +22,13 @@ Veškeré nastavení docker instance je nyní v [docker-compose.yml](https://git
 
 
 ### Spouštění 
+**!!NUTNO MÍT PYTHON A BUN!!**
+
+[python](https://python.org/)
+[bun](https://bun.sh/)
+
+`make full`
+
+### Spouštění bez aktualizací
 `docker compose up --build`
 
