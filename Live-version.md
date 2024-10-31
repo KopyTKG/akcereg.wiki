@@ -12,7 +12,7 @@ Po veškerých upravách přejmenujte [docker-compose.live.yml](https://github.c
 
 **API instance**
  - `args` hodnoty
-    - `DB_URL` - změnit heslo pro uživatele postgres => `postgresql://postgres:[heslo]@database:5432/railway`
+    - `DB_URL` - změnit heslo pro uživatele postgres => `postgresql://postgres:[heslo]@database:5432/akcereg`
     - `STAG_URL` - přenastavit na živou instanci *STAG* => `https://ws.ujep.cz/`
 
 **NextJS instance**
