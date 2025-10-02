@@ -1,13 +1,18 @@
 ## Konfigurace
 ### FrontEnd `.env`
 ```env
-NEXT_PUBLIC_BASE=`http://localhost:3000`
-NEXT_PUBLIC_API_URL=`http://localhost:9999`
+DATABASE_URL="postgresql://postgres:postgres@localhost:5432/akcereg?schema=public
+
+BASE=`http://localhost:3000`
+API=`http://localhost:9999` # Depricated
 
 NEXT_PUBLIC_TIME_GAP=8 #Hodiny
 
-# DEV VALUE NEED TO BE CHANGED
-NEXT_PUBLIC_STAG_SERVER=`https://demo-stag.zcu.cz/ws`
+# DEV VALUE NEED TO BE CHANGED FOR PRODUCTION
+# Dev
+STAG_SERVER=`https://stag-demo.zcu.cz/ws`
+# Prod
+# STAG_SERVER=`https://ws.ujep.cz/ws`
 ```
 
 ### BackEnd `.env`
