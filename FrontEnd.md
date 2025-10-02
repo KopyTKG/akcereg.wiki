@@ -1,7 +1,7 @@
 ## Konfigurace
 ### FrontEnd `.env`
 ```env
-DATABASE_URL="postgresql://postgres:postgres@localhost:5432/akcereg?schema=public
+DATABASE_URL="postgresql://postgres:postgres@localhost:5432/akcereg?schema=public"
 
 BASE=`http://localhost:3000`
 API=`http://localhost:9999` # Depricated
